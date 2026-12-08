@@ -1,0 +1,13 @@
+yaxcatd (C:\Program Files\Tableau\Tableau 2026.2\bin\yaxcat\yaxcatd.exe) built at 26ca6db listening on 127.0.0.1:8647 with 12 worker threads.
+0.009ms; [no ensemble]::AggModelServiceImpl::ping: 
+0.003ms; [no ensemble]::AggModelServiceImpl::ping: 
+2.057ms; [no ensemble]::AggModelServiceImpl::mark_stats: 
+0.005ms; [no ensemble]::AggModelServiceImpl::ping: 
+0.110ms; [no ensemble]::AggModelServiceImpl::mark_stats: 
+0.007ms; [no ensemble]::AggModelServiceImpl::ping: 
+0.142ms; [no ensemble]::AggModelServiceImpl::mark_stats: 
+0.006ms; [no ensemble]::AggModelServiceImpl::ping: 
+0.090ms; [no ensemble]::AggModelServiceImpl::mark_stats: 
+0.006ms; [no ensemble]::AggModelServiceImpl::ping: 
+0.107ms; [no ensemble]::AggModelServiceImpl::mark_stats: 
+stdin closed, exiting.
